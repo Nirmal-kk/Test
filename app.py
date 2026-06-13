@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Calculator API Running"
+    return "Calculator API v2 Running"
 
 @app.route("/add/<int:a>/<int:b>")
 def add(a, b):
